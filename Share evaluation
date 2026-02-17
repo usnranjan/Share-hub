@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Personal Website</title>
+</head>
+<body style="text-align:center; font-family:Arial; padding-top:100px;">
+  <h1>Hello 👋</h1>
+  <h2>I’m learning how to build websites!</h2>
+  <p>This is my first website.</p>
+</body>
+</html>
